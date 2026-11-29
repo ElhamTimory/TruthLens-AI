@@ -1,0 +1,7 @@
+TruthLens AI — short showcase speaking notes
+
+Slide 1: TruthLens is an AI-assisted evidence-review application. I chose this project because believable-sounding claims can spread before people check where they came from. The goal is to help people examine evidence, not to declare everything true or fake.
+
+Slide 2: Users enter a claim and paste evidence or choose a Wikipedia topic. The program identifies whether the claim is about a location, date, number, or event, then ranks sentences and compares the most relevant text using a Natural Language Inference model. In our tested example, the evidence places the Eiffel Tower in Paris and contradicts the claim that it is in Berlin.
+
+Slide 3: The NLI model matched 10 out of 12 expected labels in an early fictional test set. We found problems with irrelevant evidence and plans versus completed actions. Relevance filtering and human-review warnings reduced some problems, but this is not a verified fake-news detector. In the future I would add independent news sources, stronger fact-checking, and a larger evaluation set.
