@@ -4,7 +4,6 @@
 
 TruthLens AI helps people examine specific factual claims against reference text, review the exact evidence behind NLP assessments, and understand what remains uncertain. It grew from an AI ethics investigation of misinformation and the importance of verifying information before publishing or sharing it.
 
-![TruthLens AI Ethical Evidence Dashboard, fictional museum example](assets/truthlens_stage10_demo.webp)
 
 ## Project overview
 
