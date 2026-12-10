@@ -1,0 +1,10 @@
+# Versions used by the successful Stage 10 Colab notebook (December 2026).
+transformers==4.57.6
+huggingface_hub==0.36.0
+gradio==5.49.1
+sentence-transformers>=3.0,<6
+spacy>=3.7,<4
+torch
+pandas
+numpy
+requests
